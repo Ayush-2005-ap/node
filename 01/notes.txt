@@ -1,0 +1,10 @@
+-Modules
+    In node we have to export files and then we have to import(require) it in your main file ....
+    when we export one file then there we use module.exports or exports direcly 
+
+-File Handling(fs)
+    A directory named as fs is been needed to be imported
+    //Sync...
+        -If we want to create a file from sync method then we can direcly use fs.writeFileSync('Filename' , "Text to be written inside")
+    //Async...
+        -When we create a file without Sync then we have to create it like fs.writeFile('File Name' , 'Text to be written inside', (err) => {error});
